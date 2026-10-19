@@ -1,4 +1,4 @@
-# Tecnologías utilizadas
+# Tecnologías usadas
 
 Para desarrollar el sistema de parqueadero se utilizaron las siguientes herramientas:
 
