@@ -1,4 +1,4 @@
-# Funcionamiento del sistema
+
 
 El sistema administra un parqueadero de 40 celdas y permite registrar la entrada y salida de vehículos.
 
